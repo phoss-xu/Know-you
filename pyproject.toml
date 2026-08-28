@@ -1,0 +1,9 @@
+[project]
+name = "know-you"
+version = "0.1.0"
+description = "A Know you agent"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic>=2.13.4",
+]
