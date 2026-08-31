@@ -7,6 +7,7 @@ know-you/
   main.py              # Python 入口（后续 agent / API）
   pyproject.toml       # uv 管理的 Python 依赖
   src/shared/          # 前后端共用的 JSON 协议（Pydantic）
+  src/server/agent/    # loop / MockModel / 消息 helper（Step 2）
   web/                 # Next.js 前端
     src/app/           # 页面与布局
     src/api/           # 浏览器侧请求，组件不直接 fetch
