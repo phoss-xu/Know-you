@@ -35,6 +35,7 @@ from src.shared.messages import (
     UserMessage,
 )
 from src.shared.session import (
+    SESSION_ENTRY_ADAPTER,
     CompactionEntry,
     MessageEntry,
     SessionEntry,
@@ -61,6 +62,7 @@ __all__ = [
     "RunDoneEvent",
     "RunErrorEvent",
     "RunStreamEvent",
+    "SESSION_ENTRY_ADAPTER",
     "SessionEntry",
     "SessionResponse",
     "SessionStartEntry",
